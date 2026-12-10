@@ -1,4 +1,4 @@
-# weakly-sane.github.io
+# mat-dirge.github.io
 
 Personal academic website of **Yibin Shen**.
 
@@ -12,4 +12,4 @@ Publish from the `main` branch and the repository root (`/`).
 
 The live site will be available at:
 
-https://weakly-sane.github.io
+https://mat-dirge.github.io
