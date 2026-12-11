@@ -300,7 +300,7 @@ h1, h2 {
 }
 .about-portrait {
   display: block;
-  width: min(100%, 380px);
+  width: min(66.6667%, 253.3333px);
   height: auto;
   border: 1px solid var(--line);
   border-radius: 18px;
