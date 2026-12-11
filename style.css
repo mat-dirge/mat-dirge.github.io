@@ -305,6 +305,18 @@ h1, h2 {
   border: 1px solid var(--line);
   border-radius: 18px;
 }
+
+@media (min-width: 801px) {
+  #about .split {
+    grid-template-columns: min(27%, 253.3333px) minmax(0, 1fr);
+    column-gap: clamp(36px, 4vw, 56px);
+  }
+
+  #about .about-portrait {
+    width: 100%;
+  }
+}
+
 h2 { font-size: clamp(38px, 5vw, 64px); line-height: 1.05; margin-bottom: 0; }
 .prose { max-width: 680px; color: var(--muted); font-size: 17px; }
 .prose strong { color: var(--text); }
